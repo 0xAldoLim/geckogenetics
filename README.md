@@ -68,7 +68,7 @@ Saved pairings live in this browser’s local storage. Clearing browser data rem
 
 ## Run it yourself
 
-On Windows, after building once, double-click **Start-GeckoGenetics.cmd** to start the local website and open your browser. The launcher reuses a running GeckoGenetics preview, starts one if needed, and chooses another local port if a different app is using the usual address. It runs independently of a terminal or Codex chat. After restarting your computer, double-click it again. The printed address works on that computer while its local server runs.
+On Windows, after building once, double-click **Start-GeckoGenetics.cmd** to start the local website and open your browser. The launcher reuses a running GeckoGenetics preview, starts one if needed, and picks another local port if the usual one is busy. After restarting your computer, double-click it again. The printed address works on that computer while its local server runs.
 
 The local ZIP download includes the production website and launcher; it needs Node.js but does not need a dependency install. Extract the ZIP before opening the launcher.
 
@@ -102,6 +102,6 @@ Built with React, strict TypeScript, Vite, Tailwind CSS, Vitest, and Playwright.
 - [Genetics catalog, evidence, and references](docs/GENETICS_REFERENCES.md)
 - [Assumptions and limitations](docs/ASSUMPTIONS.md)
 - [Illustration and dependency attribution](docs/ATTRIBUTION.md)
-- [Cartoon artwork prompts and feature mapping](docs/ARTWORK.md)
+- [Cartoon artwork and feature mapping](docs/ARTWORK.md)
 
 Found a missing morph or a genetics correction? [Open an issue](https://github.com/0xAldoLim/geckogenetics/issues) with the name, original breeder records or research, and any relevant welfare evidence. New catalog entries do not automatically become independent modeled genes.
